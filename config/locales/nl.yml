@@ -1,0 +1,7 @@
+# Dutch strings go here for Rails i18n
+nl:
+  stealth: Redmine Stealth
+  enable_stealth_mode: Stealthmodus inschakelen
+  disable_stealth_mode: Stealthmodus uitschakelen
+  failed_to_toggle_stealth_mode: De stealthmodus kon niet worden gewijzigd.
+  permission_toggle_stealth_mode: Stealthmodus in- en uitschakelen
